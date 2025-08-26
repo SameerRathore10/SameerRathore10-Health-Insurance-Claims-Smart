@@ -115,13 +115,13 @@ ST2TME5HDS85QDE6FP2R5C2G0JZ0VCCVSXZ0W0B45.HealthInsuranceClaimsaa
 ![alt text](image.png)
 
 **Network**: Stacks Mainnet
-**Contract Address**: `[TO BE ADDED AFTER DEPLOYMENT]`
-**Contract Name**: `health-insurance-claims`
-**Deployer Address**: `[TO BE ADDED AFTER DEPLOYMENT]`
+**Contract Address**: 
+**Contract Name**: 
+**Deployer Address**: 
 
 ### Testnet Information:
-**Testnet Address**: `[TO BE ADDED AFTER TESTNET DEPLOYMENT]`
-**Explorer Link**: `[TO BE ADDED AFTER DEPLOYMENT]`
+**Testnet Address**:
+**Explorer Link**: 
 
 ### Deployment Status:
 - [ ] Testnet Deployment
