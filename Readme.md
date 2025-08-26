@@ -140,7 +140,7 @@ ST2TME5HDS85QDE6FP2R5C2G0JZ0VCCVSXZ0W0B45.HealthInsuranceClaimsaa
 
 ### Local Development:
 ```bash
-git clone [repository-url]
+git clone 
 cd health-insurance-claims
 clarinet check
 clarinet test
